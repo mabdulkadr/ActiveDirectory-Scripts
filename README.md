@@ -124,6 +124,8 @@ Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Report iss
 GitHub: [@mabdulkadr](https://github.com/mabdulkadr)
 Website: [momar.tech](https://momar.tech)
 
+Tool page: [Active Directory Scripts on momar.tech](https://www.momar.tech/p/active-directory-scripts-tool.html)
+
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
