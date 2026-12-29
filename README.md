@@ -1,10 +1,8 @@
 <div align="center">
 
-# Active Directory Scripts
+# 🏢 Active Directory Scripts
 
 **PowerShell scripts for Active Directory inventory, health checks, groups, and cleanup**
-
-مجموعة سكربتات PowerShell لإدارة Active Directory: فحوصات سلامة وتقارير وإدارة جماعية للمستخدمين والأجهزة والمجموعات.
 
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=for-the-badge&logo=powershell&logoColor=white)](https://learn.microsoft.com/en-us/powershell/)
 [![Platform](https://img.shields.io/badge/Platform-Windows-0F172A?style=for-the-badge)](https://www.microsoft.com/windows)
@@ -13,11 +11,11 @@
 
 </div>
 
-## Overview
+## 📋 Overview
 
 **Active Directory Scripts** is a production-oriented toolkit of standalone PowerShell tools covering the most common Active Directory tasks: health checks, reporting, bulk user management, computer lifecycle, and group synchronization. Each tool ships in its own folder with a dedicated README, works independently, and depends only on the RSAT **ActiveDirectory** module on Windows PowerShell 5.1+. It is built for IT operations and helpdesk teams that manage users, computers, groups, and Domain Controllers every day.
 
-## Features
+## ✨ Features
 
 - **Get AD Health** (`Get-ADHealth\`) — Domain Controller health check covering DNS, ICMP, uptime, time sync, disk, services, and `DCDIAG`, delivered as an HTML report.
 - **Active Directory Reports** (`ActiveDirectoryReports\`) — Six menu-driven HTML inventory reports: computers, Domain Controllers, workstations, servers, account status, and OS grouping.
@@ -29,7 +27,7 @@
 - **Shadow Group** (`Shadow-Group\`) — Keeps a group in exact sync with the users of one or more OUs, with dry-run mode and a per-run change cap.
 - **Join Unjoin Computer Tool** (`JoinUnjoinComputerTool-GUI\`) — WPF GUI for helpdesk teams to join, disjoin, and clean up computer objects across AD and Microsoft Entra ID, with light/dark theme.
 
-## Requirements
+## ⚙️ Requirements
 
 | Item | Requirement |
 | --- | --- |
@@ -38,7 +36,7 @@
 | Module | RSAT: Active Directory module (`ActiveDirectory`) on the machine running the tool |
 | Permissions | Per-tool permissions are documented in each tool's own README. Most scripts are **read-only**; the disable/delete/add tools require write rights in AD |
 
-## Installation
+## 🚀 Installation
 
 ```powershell
 git clone https://github.com/mabdulkadr/ActiveDirectory-Scripts.git
@@ -46,7 +44,7 @@ git clone https://github.com/mabdulkadr/ActiveDirectory-Scripts.git
 
 Each tool is **self-contained**: copy a tool folder and run its script without shared dependencies.
 
-## Usage
+## 💻 Usage
 
 Run a tool's script from its own folder; parameters and options are documented in each tool's README and in the script's comment-based help (`Get-Help .\ScriptName.ps1 -Detailed`). Quick start:
 
@@ -55,12 +53,12 @@ Run a tool's script from its own folder; parameters and options are documented i
 .\Get-ADHealth\Get-ADHealth.ps1
 ```
 
-## Examples
+## 📝 Examples
 
 - **Daily health check:** run `Get-ADHealth.ps1` against your Domain Controllers to produce the HTML health report (DNS, services, time sync, disk, `DCDIAG`).
 - **Safe group sync:** run `Sync-ShadowGroup.ps1` in dry-run mode first to preview the changes before letting it sync a group with the users of an OU.
 
-## Index
+## 📚 Index
 
 | Tool | File | Description | Exit codes |
 | --- | --- | --- | --- |
@@ -101,36 +99,36 @@ ActiveDirectory-Scripts
 `-- README.md
 ```
 
-## Safety
+## 🛡️ Safety
 
 - Most scripts are **read-only**; always review the destructive tools (`DisableUsersInOU`, `Disable-InactiveComputers`, `Shadow-Group`) against a staging OU first.
 - Apply the per-tool security requirements from each README. Never hard-code credentials in these scripts.
 - The GUI tool (`JoinUnjoinComputerTool-GUI`) must be run from an **elevated** PowerShell session: open PowerShell as Administrator first — the tool does not elevate itself.
 
-## Logging & Exit Codes
+## 📊 Logging & Exit Codes
 
 - CLI tools exit with **0 on success** and **1 on failure** (the GUI tool exits 0 when the window is closed normally).
 - Tools that change accounts keep a per-item log or report (for example per-user logging in `DisableUsersInOU` and the HTML audit trail in `Disable-InactiveComputers`); see each tool's README for its exact log/report behaviour.
 
-## Changelog
+## 📜 Changelog
 
 See [CHANGELOG.md](CHANGELOG.md). Latest: documentation standardised to the unified layout (2026-12-29).
 
-## Contributing
+## 🤝 Contributing
 
 Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Report issues at [github.com/mabdulkadr/ActiveDirectory-Scripts/issues](https://github.com/mabdulkadr/ActiveDirectory-Scripts/issues).
 
-## License
+## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
 
-## Author
+## 👤 Author
 
 **Mohammad Abdelkader Omar** — [momar.tech](https://www.momar.tech/) · Tool page: [Active Directory Scripts on momar.tech](https://www.momar.tech/p/active-directory-scripts-tool.html) · GitHub: [@mabdulkadr](https://github.com/mabdulkadr)
 
 ---
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 This collection and every script it contains are provided as-is with no warranty of any kind. Test the tools in a staging environment before deploying to production. The authors assume no liability for any damage or data loss resulting from their use.
 
