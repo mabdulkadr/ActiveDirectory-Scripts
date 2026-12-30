@@ -136,7 +136,9 @@ This collection and every script it contains are provided as-is with no warranty
 
 <div align="center">
 
-**If this collection saves you time, star the repo — it helps others find it.**
+⭐ **If this collection saves you time, star the repo — it helps others find it.**
+
+[Report an Issue](https://github.com/mabdulkadr/ActiveDirectory-Scripts/issues) · [momar.tech](https://momar.tech)
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/mabdulkadrx)
 
